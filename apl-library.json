@@ -1,0 +1,20 @@
+{
+  "name": "spdx3_validate",
+  "package": "spdx3-validate",
+  "version": "1.0.0",
+  "title": "مكتبة spdx3_validate — مكتبة spdx3_validate للغة APL للغة APL",
+  "description": "مكتبة spdx3_validate للغة APL. كلمات عربية للغة APL تلف حزمة spdx3_validate.",
+  "entry": "spdx3_validate_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "spdx3-validate"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "spdx3_validate"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-spdx3_validate"
+}
